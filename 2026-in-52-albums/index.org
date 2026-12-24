@@ -3,9 +3,181 @@
 #+OPTIONS: html-style:nil H:1 num:nil toc:nil
 The concept's pretty simple.  One album per week, not necessarily [[https://nmmull.github.io][my]]
 favorite album of the week, not necessarily a new album, just one I
-listened to and liked.
+listened to and (at least sort of) liked.  Everything's written
+without the use of AI.
 
-This microblog is written without the use of generative AI.
+-----
+
+* Week 52 (12/20)
+
+#+ATTR_HTML: :width 300px
+[[file:covers/greatest-hits.jpg]]
+
+[[https://thesaurusrexband.bandcamp.com/album/thesaurus-rex-greatest-hits][*Thesaurus Rex-Greatest Hits* by Thesaurus Rex]]
+
+And we end the year with something a bit, different, at least for me.
+First off, great band name.  They work in a similar vein conceptually
+as They Might be Giants: verging on novelty music, but not quite, and
+also sad, but not immediately so.  They work in a similar vein
+sonically as Fun: with Queen-ish tendencies, a clear idiosyncratic
+singing style, maybe a bit more "fun" than Fun, with some forays into
+big-dancey-pop-punk-lite a la, uh, like Grouplove and Two Door Cinema
+Club and others in that vast bucket.  The worlds their songs inhabit
+very much are not my own, most are about fucking up in ways that don't
+align with the ways I fuck up, but they're still emotionally moving
+enough to have some universality.  They're playing a show with Boys Go
+to Jupiter (of Week 46) that I'll prolly try to go to because if
+anything, it seems like it'll be a good time.
+
+And so, time to sign off.  What a ride.  Definitely not worth it, but
+if one person read one thing and chuckled once, I'll consider it a
+win.
+
+-----
+
+* Week 51 (12/13)
+
+#+ATTR_HTML: :width 300px
+[[file:covers/old-ramon.jpg]]
+
+[[https://redhousepainters.bandcamp.com/album/old-ramon][*Old Ramon* by Red House Painters]]
+
+I was recently at a record store chatting up the person ringing me up
+(I'd like to believe I do this because I'm a friendly person, but it's
+possible it's just because I don't like silence, still teasing that
+one apart) and I asked him what any reasonable person would ask in
+this scenario: /what music have you been listening to?/ He said Sun
+Kil Moon, and another of the folks working there added Red House
+Painters (I forgot which particular albums).  I forgot about this for
+a day or two, then looked it up, and here we are.  What a truly
+spectacular album.  It feels of a different time (because it is)
+that's not completely unfamiliar, but which is tied up in my mind with
+growing up, and experiencing culture in a completely different way
+(i.e., through my Dad's music tastes, through movies, through radio
+when radio was good).
+
+The first notable feature of this album that's easy to overlook is
+that every song is quite long by contemporary standards.  And they're
+not complex, they just sort of, exist, to let you live in them.  It's
+been a while since I've listened to music like this.  Music "these
+days" (God, I hate that turn of phrase, but I'm feeling lazy right
+now) is often tied to a moment or an aural slight of hand (e.g., the
+"drop").  Letting a song just be feels like a luxury.  And Mark
+Kozelek's voice seems perfect for this.  Smooth and round, but not
+polished.  I tend to play like-band arithmetic when I listen to music
+(this is <band> plus <other band> minus <third band> with a dash of
+<who knows what>), but I don't have the vocabulary to play this round.
+And there are certainly people who could play, I'm just an ignoramus
+when it comes to this era of music.  I'm gonna swing though: it's like
+if Rufus Wainwright started a jam band (someone please let me know if
+that works).  But even just the transition from Void to Between Days
+is completely wild to me. Two amazing songs, but with completely
+different characters.
+
+And like any great music of the past (too be fair to, its not that
+old) it's satisfying to hear newer band in the sonic equation.  There
+are hints of Sufjan Stevens (Djohariah is still a favorite ~17m jam of
+mine), maybe a bit of Phoebe Bridgers, maybe a bit of Gregory Uhlmann,
+and even some Sheer Mag to some extent.
+
+-----
+
+* Week 50 (12/6)
+
+#+ATTR_HTML: :width 300px
+[[file:covers/thank-your-lucky-stars.jpg]]
+
+[[https://beachhouse.bandcamp.com/album/thank-your-lucky-stars][*Thank Your Lucky Stars* by Beach House]]
+
+Oh Beach House.  For some reason this last couple weeks I've found a
+couple bands I haven't thought about in years make it onto my
+listening queue (I guess, the reason is that I've been spending time
+with someone with this taste, it's been very fun).  I'm not convinced
+I listened to this album when it came out.  I think I like it a bit
+more than [[https://beachhouse.bandcamp.com/album/depression-cherry][*Depression Cherry*]], it brings to mind the Julie Cruise
+songs from Twin Peaks, modernized and with a dash of Timber Timbre.
+Though if I'm being completely honest this album is really more of a
+mental bookmark of a lovely time I had with a lovely person.  At some
+point, this matters so much more than the music itself (though I love
+the music too).
+
+
+-----
+
+* Week 49 (11/29)
+
+#+ATTR_HTML: :width 300px
+[[file:covers/love-aggregates.jpg]]
+
+[[https://asherwhite.bandcamp.com/album/love-aggregates][*Love Aggregates* by Asher White]]
+
+I came across this album on accident.  I was digging around Feeding
+Tube Records (home of many favorites, particularly Ryan Power ([[https://ryanpower.bandcamp.com/album/they-sell-doomsday][*They
+Sell Doomsday*]] is still a revelation in the burgeoning
+ironic-pop-bossa-nova genre)) in part because they often collaborate
+with Ba Da Bing Records (home of Tiny Ruins) and came across [[https://asherwhite.bandcamp.com/album/home-constellation-study][*Home
+Constellation Study*]]. I was hooked on Downstate Prairie, a just
+impossible to pin down song.  Decided to give this a go, and yeah,
+still on the rotation after all these week.  They have incredible ear
+for subtle sonic touches, and a knack for earworms that force me to
+question how much I like this trend of reviving big-band-disco and
+power-pop (it's starting to seem like a lot, though the
+high-school-normie-contrarian in me wants to push back (isn't disco...kinda kitchy?)).
+
+But reading that back, I think it's a somewhat unfair
+characterization.  Asher White is only 26 but has been making music
+for what seems like forever (I've hardly engaged with their
+discography, mostly out of fear that I won't like it as much as I like
+this album, a fear that eventually dissipates, but does linger for
+quite a while).  They're one of these folks (a sort of person I grew
+up around n-fold) for whom writing music is just something you "do,"
+endlessly.  I've always appreciated artists who are able to produce
+like this, share their trajectory so openly (it helps when you're very
+good at what you do).  This is just to say that this album has a
+genrelessness that I think characterizes a lot of music at the moment
+(I'm particularly thinking of Alex G, but there are certainly others).
+
+As an aside, I recently listened to an interview of George Sanders (on
+the recommendation of a friend (thanks again)), and it's nice to have
+artists that counterbalance the Asher-White-style compositional drive
+(not to try to over characterize Asher White, I imagine they have some
+Saunderian streaks as well).  I connect more with the neurotic editor
+than the prolific explorer, but this doesn't feel like a choice (if it
+was, I'd probably switch sides).
+
+
+-----
+
+* Week 48 (11/22)
+
+#+ATTR_HTML: :width 300px
+[[file:covers/ceremony.jpg]]
+
+[[https://tinyruins.bandcamp.com/album/ceremony][*Ceremony* by Tiny Ruins]]
+
+My aspirations to finish the year strong were unsurprisingly dashed.
+It's now Christmas eve, and I've decided to backfill the albums with
+whom I lived for the waning weeks of 2026.  And what a fun collection.
+
+I can't for the life of me remember why I started listening to Tiny
+Ruins. [[https://tinyruins.bandcamp.com/album/olympic-girls][*Olympic Girls*]] has been part of my (tiny) record collection
+for a long time.  Hollie Fullbrook's voice is not wholely unfamiliar,
+there are hints of Joni Mitchell, particularly in the way the voice is
+a natural extension of the music's lyricism.  There's a fullness to
+her voice that seems to contradict its airiness.  I'm also generally a
+sucker for no-vibrato singing. But I think her phrasing is what gets
+me; she's sort of just melodically talking.
+
+Similar to Black Sea Dahu of Week 23, the arrangements of these
+deceptively simple indie folk songs require several listens to
+appreciate.  And although I can't speak to this with any degree of
+authority, this new album feels less like mimicry, and a bit more
+carved out, with percussive elements that seem (at the risk of coming
+off very ignorant) rooted in New Zealand musical aesthetics (I could
+actually do the research, but I'm tired, and have decided instead to
+wait for someone to correct me).
+
+-----
 
 * Week 47 (11/15)
 
@@ -103,11 +275,11 @@ So...
 
 [[https://devlemons.bandcamp.com/album/hunting-what-we-already-killed][*hunting what we already killed* by Dev Lemons]]
 
-This album convinces me that contemprary irony has come full circle.
+This album convinces me that contemporary irony has come full circle.
 It feels right out of the early 2010s, but doesn't carry any of the
-that implicit brow-wiggling I associate with "young" folk (i.e., folk
-5-10 years younger than me) reviving the beat-heavy alt-rock of my
-radio-listening days.
+that implicit brow-wiggling I associate with "young" folks (i.e.,
+folks ~10 years younger than me) reviving the beat-heavy alt-rock of
+my radio-listening days.
 
 -----
 
@@ -141,13 +313,13 @@ I kind of hate how much I like this.  It's nearly kitschy, but in a
 way that doesn't detract from the ultimate goal of creating an
 authentic recontextualization of baroque music. Maybe I'm just
 bothered by the fact that this isn't the only classical album with
-accordian that I've liked this year, there was also [[https://cypres.bandcamp.com/album/circa-diem-cyp4672][Circa Diem]] by Les
-Heures Bleues (on the same label).  Maybe it's about time that
-accordion was an integral part of the classical canon?  From the
-liner notes: "Rostropovich himself claimed that the bayan (the Russian
+accordian that I've liked this year, there was also [[https://cypres.bandcamp.com/album/circa-diem-cyp4672][*Circa Diem*]] by
+Les Heures Bleues (on the same label).  Maybe it's about time that
+accordion was an integral part of the classical canon?  From the liner
+notes: "Rostropovich himself claimed that the bayan (the Russian
 accordion) was a better match for the cello than the piano."  I think
-kind of convinced, I just can't tell yet at the moment if this is a
-phase or true tonal breakthrough.
+I'm convinced, I just can't tell yet at the moment if this is a phase
+or true tonal breakthrough.
 
 -----
 
@@ -229,8 +401,8 @@ to hear the picks and strums, the strings hitting the frets, I'm not
 sure why, something about knowing there's a human at the other end of
 it all).  I'm also a sucker for polyrhythms; and turns out she got me
 once already without me realizing.  The piece /Etude 7th/ appeared in
-big-band form on one of my favorite albums from last year, [[https://nuartorchestra.bandcamp.com/album/the-tivoli-sessions-1][The Trivoli
-Sessions]] by Nu Art Orchestra. It confused me the first time I heard it
+big-band form on one of my favorite albums from last year, [[https://nuartorchestra.bandcamp.com/album/the-tivoli-sessions-1][*The Trivoli
+Sessions*]] by Nu Art Orchestra. It confused me the first time I heard it
 on this album, like when you see someone from your past while in an
 unfamiliar city.
 
@@ -347,7 +519,7 @@ word).
 As the summer concludes (and the Fall semester begins (Jesus, what
 happened)) I find myself coming back to this mini project of Dimitri
 Grimm/Dim Grimm/Dimlite a.o.  I know of D.G. through his now defunct
-project Misel Quinto; [[https://everestrecords.bandcamp.com/album/sleep-over-pieces-vol-1][Sleep Over Pieces Vol. 1]] remains for me one of
+project Misel Quinto; [[https://everestrecords.bandcamp.com/album/sleep-over-pieces-vol-1][*Sleep Over Pieces Vol. 1*]] remains for me one of
 the most genre-defining highly-underrated electro-acoustic albums from
 the aughts (which I didn't discover until college (the early tens)).
 This mixtape carries on what feels like a long-lost tradition; it
@@ -366,20 +538,21 @@ Best enjoyed on a slightly sticky summer dusk-walk.
 
 [[https://silvanstrauss.bandcamp.com/album/sprinting][*SPRINTING* by Silvan Strauss]]
 
-I don't recall how I came learn about Silvan Strauss.  The album [[https://silvanstrauss.bandcamp.com/album/live-at-clouds-hill][*Live
-at Cloud Hill*]] may have been a bandcamp-equivalent-of-doom-scrolling
-find.  He's an impressive percussionist and he better than anyone hits
-the genre dartboard right on that jazz/hip-hop line (off screen:
-"we're gonna have'ta pull out the magnifier...").  This album's foray
-into footwork is so natural it verges on being uninteresting, but as
-usual it's all in the details.  Good headphones and/or multiple listens
-make this one, and it goes by quick so it's easy to do (and also easy
-to miss).  The synth sweep in the opener /ALL BOSSES/ couldn't
-honestly make the entire album worth it, but as a whole it's studded
-with endless tiny gems; there's a whole world of blips and clicks
-living underneath the triumphant synth riff of /STRESSED OUT (FEEL
-ALL)/.  I've never really been a footwork fan, but this album is
-another example of how the genre's fringes breed masters.
+I don't recall how I came to learn about Silvan Strauss.  The album
+[[https://silvanstrauss.bandcamp.com/album/live-at-clouds-hill][*Live at Cloud Hill*]] may have been a
+bandcamp-equivalent-of-doom-scrolling find.  He's an impressive
+percussionist and he better than anyone hits the genre dartboard right
+on that jazz/hip-hop line (off screen: "we're gonna have'ta pull out
+the magnifier...").  This album's foray into footwork is so natural it
+verges on being uninteresting, but as usual it's all in the details.
+Good headphones and/or multiple listens make this one, and it goes by
+quick so it's easy to do (and also easy to miss).  The synth sweep in
+the opener /ALL BOSSES/ could honestly make the entire album worth it,
+but as a whole it's studded with endless tiny gems; there's a whole
+world of blips and clicks living underneath the triumphant synth riff
+of /STRESSED OUT (FEEL ALL)/.  I've never really been a footwork fan,
+but this album is another example of how the genre's fringes breed
+masters.
 
 -----
 
@@ -765,7 +938,7 @@ project.
 #+ATTR_HTML: :width 300px
 [[file:covers/everything.jpg]]
 
-[[https://blackseadahu.bandcamp.com/album/everything][*Everything* by Black Sea Dehu]]
+[[https://blackseadahu.bandcamp.com/album/everything][*Everything* by Black Sea Dahu]]
 
 Okay, so I made a suggestive hint last time as to what kind of album
 I'd be covering this week.  And I did give [[https://www.prestomusic.com/jazz/products/8496511--clifford-brown-and-max-roach-at-basin-street][*Clifford Brown and Max
@@ -774,10 +947,10 @@ listens.  But I have to stay true to the concept of this microblog,
 and the reality is this album ultimately dominated my queue (also, who
 the f*** cares? I'm well aware no one's reading this).
 
-Black Sea Dehu is another Swiss band on [[https://mouthwateringrecords.bandcamp.com][Mouthwatering Records]] (the
+Black Sea Dahu is another Swiss band on [[https://mouthwateringrecords.bandcamp.com][Mouthwatering Records]] (the
 label is the intermediate node in my web-surfing-graph from To Athena
-of Week 21).  The first important point to address: /What is a Dehu?/
-Great question.  A Dehu is a mountain-goat-ish creature whose legs are
+of Week 21).  The first important point to address: /What is a Dahu?/
+Great question.  A dahu is a mountain-goat-ish creature whose legs are
 shorter on one side of its body (naturally).  From [[https://en.wikipedia.org/wiki/Dahu][Wikipedia]]: "there
 are two different types of dahu: the /laevogyrous dahu/, with shorter
 legs on its left side, walks around the mountain counterclockwise; the
