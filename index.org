@@ -27,7 +27,9 @@ My office hours for the Fall 2026 semester are ~MTW 5:00PM-6:00PM CDS907~.
 + *CAS CS 400* Type Theory and Mechanized Reasoning
   + [[https://nmmull.github.io/CS491-S24/index.html][Spring 2024]]
 * Writing
+
 + [[file:2026-in-52-albums/index.org][2026 in 52 Albums]] (ongoing)
++ [[file:writing/on-teaching.org][On Teaching Now]]
 + [[file:writing/distinguish.org][Explosives and Distinguishers]]
 + [[file:writing/papacy.org][On the Papacy of Bertrand Russell]]
 + [[https://www.proquest.com/docview/2854850937?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses][Weak and Strong Normalization of Tiered Pure Type Systems via Type-Preserving Translation]]
